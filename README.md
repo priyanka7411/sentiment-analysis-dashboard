@@ -115,8 +115,13 @@ sentiment-dashboard/
 3. **Visualization**: Creates interactive charts using Plotly
 4. **Word Cloud**: Generates visual representation of frequent words
 5. **Export**: Allows downloading analyzed data
+# Sentiment Analysis Dashboard
 
-## Screenshots
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sentiment-analysis-dashboard-jstnpzj2a5f79qq4ccayag.streamlit.app)
+
+🔗 **Live Demo**: [https://sentiment-analysis-dashboard-jstnpzj2a5f79qq4ccayag.streamlit.app](https://sentiment-analysis-dashboard-jstnpzj2a5f79qq4ccayag.streamlit.app)
+
+A professional web-based dashboard for analyzing customer reviews and feedback using Natural Language Processing (NLP) and interactive visualizations.
 
 ## Screenshots
 
